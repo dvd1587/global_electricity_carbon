@@ -1,0 +1,11 @@
+entity,entity_code,region,avg_intensity,prior_avg_intensity,yoy_change,yoy_change_pct
+Uruguay,URY,Latin America,59.79,45.5,14.29,31.41
+Portugal,PRT,Europe,123.0,99.1,23.900000000000006,24.12
+Kenya,KEN,Africa,92.12,76.38,15.740000000000009,20.61
+Belgium,BEL,Europe,179.18,152.46,26.72,17.53
+Switzerland,CHE,Europe,57.97,50.96,7.009999999999998,13.76
+Lithuania,LTU,Europe,172.89,152.85,20.039999999999992,13.11
+Chile,CHL,Latin America,273.1,243.96,29.140000000000015,11.94
+North Macedonia,MKD,Europe,616.49,572.13,44.360000000000014,7.75
+Spain,ESP,Europe,138.46,129.13,9.330000000000013,7.23
+Brazil,BRA,Latin America,91.09,85.28,5.810000000000002,6.81
